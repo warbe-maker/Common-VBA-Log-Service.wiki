@@ -1,0 +1,1 @@
+Writing items aligned in columns is the main functionality of the log-services. Thus the log-services may rather use a specific column alignment writing service than having it fully implemented.
